@@ -1,0 +1,27 @@
+<h2>Pets Available for Adoption</h2>
+
+<table class="pet-table">
+  <thead>
+    <tr>
+      <th>Pet ID</th>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Gender</th>
+      <th>Age</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let pet of pets">
+      <td>{{ pet.empNo }}</td>
+      <td>{{ pet.fullname }}</td>
+      <td>{{ pet.type }}</td>
+      <td>{{ pet.gender }}</td>
+      <td>{{ pet.age }} yrs</td>
+      <td>
+        <span *ngIf="pet.status === 'Available'" class="available">🐾 Available</span>
+        <span *ngIf="pet.status !== 'Available'" class="adopted">✅ Adopted</span>
+      </td>
+    </tr>
+  </tbody>
+</table>

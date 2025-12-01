@@ -1,0 +1,12 @@
+.emplist h2 { color:#ff6b9c; margin:0 0 12px; }
+.controls { display:flex; gap:12px; align-items:center; margin-bottom:12px; }
+.controls input { padding:6px; border-radius:8px; border:1px solid #e6dfe6; }
+
+.emp-table { width:100%; border-collapse:collapse; background:#fff; border-radius:12px; overflow:hidden; box-shadow: 0 8px 26px rgba(0,0,0,0.06); }
+.emp-table thead { background: linear-gradient(90deg,#ffeef6,#fff6e9); }
+.emp-table th, .emp-table td { padding:12px 14px; text-align:left; border-bottom:1px solid #f3eef3; }
+.emp-table tbody tr:hover { background:#fff9fb; }
+.status.active { color: #007c5f; font-weight:700; }
+.badge { padding:6px 8px; border-radius:8px; background:#fff2f6; color:#ff6b9c; font-weight:700; }
+.badge.high { background:#e6fff0; color:#0b7a4b; }
+.empty { padding:28px; border-radius:12px; background:#fff7f9; box-shadow: 0 8px 20px rgba(255,182,193,0.06); text-align:center; color:#7a6b72; }

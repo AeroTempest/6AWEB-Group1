@@ -1,0 +1,30 @@
+<div class="hero-section text-center">
+  <h1 class="title">🐾 Find Your New Best Friend 🐾</h1>
+  <p class="subtitle">
+    Adopt a loving pet today and give them the forever home they deserve.
+  </p>
+  <button class="btn btn-lg btn-primary adopt-btn">Browse Pets</button>
+</div>
+
+<div class="container mt-5">
+  <h2 class="text-center section-title">Featured Pets</h2>
+
+  <div class="row mt-4">
+    @for (pet of featuredPets; track pet.name) {
+      <div class="col-md-4 mb-4">
+        <div class="card pet-card">
+          <img class="card-img-top pet-img" [src]="pet.img" [alt]="pet.name">
+
+          <div class="card-body text-center">
+            <h4 class="pet-name">{{ pet.name }}</h4>
+            <p class="pet-type">{{ pet.type }}</p>
+
+            <button class="btn btn-sm btn-success rounded-pill">
+              Adopt {{ pet.name }}
+            </button>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>

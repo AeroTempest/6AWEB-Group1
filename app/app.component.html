@@ -1,0 +1,22 @@
+<header class="site-header">
+  <div class="brand">
+    <h1>SunnyPaws Co.</h1>
+    <p class="tag">Adopt. Love. Repeat.</p>
+  </div>
+
+  <nav class="nav">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Home</a>
+    <a routerLink="/employees" routerLinkActive="active">Employee List</a>
+    <a routerLink="/products" routerLinkActive="active">Products/Services</a>
+    <a routerLink="/about" routerLinkActive="active">About</a>
+  </nav>
+</header>
+
+<main class="main">
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="footer">
+  <p>© {{ currentYear }} SunnyPaws Co. — Created for Prelim Project</p>
+
+</footer>
